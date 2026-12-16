@@ -335,14 +335,7 @@ My interests include:
 
 ---
 
-## Contribution Activity
 
-<div align="center">
-
-[![Mridhula's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MridhulaDevi&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/MridhulaDevi)
-
-</div>
----
 
 ## Current Learning Roadmap
 
