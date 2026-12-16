@@ -339,10 +339,9 @@ My interests include:
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MridhulaDevi&bg_color=0F172A&color=2DD4BF&line=14B8A6&point=FFFFFF&area=true&area_color=0D9488&hide_border=true" alt="Contribution Activity Graph"/>
+[![Mridhula's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MridhulaDevi&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/MridhulaDevi)
 
 </div>
-
 ---
 
 ## Current Learning Roadmap
