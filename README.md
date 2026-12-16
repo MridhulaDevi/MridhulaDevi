@@ -10,8 +10,8 @@ Full-stack developer and RPA engineer, currently a pre-final year B.E. Computer 
 
 ### What I work with
 
-**Development:** Java, Spring Boot, MySQL, HTML/CSS/JavaScript
-**Automation:** UiPath, RPA workflow design, Orchestrator, Regex-based data extraction
+- **Development:** Java, Spring Boot, MySQL, HTML/CSS/JavaScript
+- **Automation:** UiPath, RPA workflow design, Orchestrator, Regex-based data extraction
 
 ---
 
