@@ -325,11 +325,7 @@ My interests include:
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MridhulaDevi&show_icons=true&hide_border=true&bg_color=0F172A&title_color=2DD4BF&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=MridhulaDevi&hide_border=true&background=0F172A&ring=14B8A6&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
 
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MridhulaDevi&layout=compact&hide_border=true&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&langs_count=8" alt="Most Used Languages"/>
 
 </div>
 
@@ -337,20 +333,7 @@ My interests include:
 
 
 
-## Current Learning Roadmap
 
-```mermaid
-flowchart LR
-    A["Java & Spring Boot"] --> B["Advanced Backend Engineering"]
-    B --> C["System Design"]
-    C --> D["Cloud & DevOps"]
-
-    E["React & Full Stack"] --> F["Application Architecture"]
-    F --> C
-
-    G["AI & RPA"] --> H["Intelligent Automation"]
-    H --> F
-```
 
 My goal is to strengthen my software engineering fundamentals while building reliable, scalable, and intelligent applications that solve meaningful problems.
 
