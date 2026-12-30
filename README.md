@@ -319,13 +319,13 @@ My interests include:
 
 ---
 
-## GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MridhulaDevi&show_icons=true&hide_border=true&bg_color=0F172A&title_color=2DD4BF&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MridhulaDevi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2DD4BF&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="Mridhula's GitHub Statistics"/>
 
-
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MridhulaDevi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&langs_count=8" alt="Most Used Programming Languages"/>
 
 </div>
 
