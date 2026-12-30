@@ -323,12 +323,15 @@ My interests include:
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MridhulaDevi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2DD4BF&icon_color=14B8A6&text_color=E2E8F0&rank_icon=github" alt="Mridhula's GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MridhulaDevi&theme=github_dark" alt="GitHub Stats"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MridhulaDevi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2DD4BF&text_color=E2E8F0&langs_count=8" alt="Most Used Programming Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MridhulaDevi&theme=github_dark" alt="Most Used Languages"/>
+
+<br/>
+
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MridhulaDevi&theme=github_dark" alt="GitHub Contribution Summary"/>
 
 </div>
-
 ---
 
 
